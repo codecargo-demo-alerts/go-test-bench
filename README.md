@@ -1,3 +1,5 @@
+Copy of https://github.com/Contrast-Security-OSS/go-test-bench for CodeCargo security-alert testing. Deliberately vulnerable; do not deploy.
+
 # Go Test Bench
 
 [![CI](https://github.com/Contrast-Security-OSS/go-test-bench/workflows/CI/badge.svg)](https://github.com/Contrast-Security-OSS/go-test-bench/actions)
